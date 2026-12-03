@@ -1,5 +1,7 @@
 # depsnap
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/depsnap` is released.
+
 **Dependency snapshot tool. Capture, compare, and analyze project dependency state over time.**
 
 ## 描述
@@ -16,9 +18,9 @@ depsnap 通过快照机制捕获项目依赖状态，支持时序分析和依赖
 ## 安装
 
 ```bash
-npm install depsnap -g
+npm installNone github:zkzWilliamzhou/depsnap -g
 # 或
-pip install depsnap
+pip install "git+https://github.com/zkzWilliamzhou/depsnap.git"
 ```
 
 ## 使用
